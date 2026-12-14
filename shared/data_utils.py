@@ -22,9 +22,3 @@ def find_data(root=None, **patterns):
         print(f'{name:>6}: {found[name]}')
     return found
 
-# This competition
-paths = find_data(
-    train=lambda n: n == 'train.csv',
-    test=lambda n: n == 'test.csv',
-    sub=lambda n: 'submission' in n,
-)
